@@ -1,0 +1,238 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #141E30, #243B55);
+}
+
+/* Glass Effect Phone */
+.phone {
+    max-width: 350px;
+    margin: 20px auto;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+    overflow: hidden;
+    min-height: 90vh;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    color: white;
+}
+
+/* Header */
+.header {
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Timer */
+.timer {
+    text-align: right;
+    padding: 10px;
+    color: #ff7675;
+}
+
+/* Question */
+.question {
+    padding: 20px;
+    font-size: 18px;
+}
+
+/* Options */
+.option {
+    background: rgba(255,255,255,0.2);
+    margin: 10px 20px;
+    padding: 12px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.option:hover {
+    transform: scale(1.05);
+    background: rgba(255,255,255,0.3);
+}
+
+/* Correct */
+.correct {
+    background: #00b894 !important;
+}
+
+/* Wrong */
+.wrong {
+    background: #d63031 !important;
+}
+
+/* Button */
+.btn {
+    margin: 20px;
+    padding: 12px;
+    text-align: center;
+    background: linear-gradient(45deg, #6c63ff, #00c6ff);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button Hover */
+.btn:hover {
+    transform: scale(1.08);
+}
+
+/* Result */
+.result {
+    text-align: center;
+    padding: 30px;
+    font-size: 22px;
+}
+.progress {
+    height: 6px;
+    background: rgba(255,255,255,0.2);
+    margin: 0 20px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background: #00c6ff;
+    transition: 0.5s;
+}
+/* Light Mode */
+body.light {
+    background: #f5f6fa !important;
+    color: black !important;
+}
+
+body.light .phone {
+    background: white !important;
+    color: black !important;
+}
+
+body.light .option {
+    background: #e0e0e0 !important;
+    color: black !important;
+}
+
+/* 🔥 IMPORTANT: click correct/wrong also visible in light mode */
+body.light .correct {
+    background: #2ecc71 !important;
+    color: white !important;
+}
+
+body.light .wrong {
+    background: #e74c3c !important;
+    color: white !important;
+}
+
+body.light .header {
+    background: #6c63ff !important;
+    color: white !important;
+}
+
+body.light .timer {
+    color: red !important;
+}
+.btn:active {
+    transform: scale(0.95);
+}
+.result {
+    font-size: 26px;
+    font-weight: bold;
+    color: #00cec9;
+}
+#restartBtn{
+    display: none;
+}
+.question, .option {
+    transition: all 0.3s ease;
+}
+.option.correct {
+    transform: scale(1.05);
+}
+
+.option.wrong {
+    transform: scale(0.95);
+}
+.fade-out {
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+}
+
+.fade-in {
+    opacity: 1;
+    transform: translateY(0);
+    transition: all 0.3s ease;
+}
+.shake {
+    animation: shake 0.3s;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+}
+.result {
+    font-size: 30px;
+    font-weight: bold;
+    animation: pop 0.6s ease;
+}
+
+@keyframes pop {
+    0% { transform: scale(0.5); }
+    100% { transform: scale(1); }
+}
+.start-screen {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.start-screen h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+#certificate {
+    background: white;
+    color: black;
+    margin: 20px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+
+    /* 🔥 IMPORTANT FIX */
+    display: none;
+}
+
+#certificate h2 {
+    color: #6c63ff;
+}
+#leaderboard {
+    background: rgba(255,255,255,0.1);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+#leaderboard ul {
+    list-style: none;
+    padding: 0;
+}
+
+#leaderboard li {
+    margin: 10px 0;
+    padding: 10px;
+    background: rgba(0,0,0,0.2);
+    border-radius: 10px;
+}
